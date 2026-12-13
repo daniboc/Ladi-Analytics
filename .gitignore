@@ -1,0 +1,25 @@
+# Ambienti virtuali e cache Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# IDE
+.idea/
+.vscode/
+
+# Segreti e configurazioni locali
+.env
+
+# Database locali e file estratti
+data/*.duckdb
+data/*.duckdb.wal
+data/*.parquet
+
+# Output generati dagli script (gli esempi per GitHub vanno in docs/images/)
+output/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
