@@ -14,6 +14,13 @@ DOCS_IMAGES_DIR = PROJECT_ROOT / "docs" / "images"
 DATA_MODE = os.getenv("LADI_DATA_MODE", "sim").strip().lower()
 DUCKDB_PATH = PROJECT_ROOT / os.getenv("LADI_DUCKDB_PATH", "data/ladi_sim_2026.duckdb")
 
+# Configurazione MySQL 8.4 (sorgente produzione / Local)
+MYSQL_HOST = os.getenv("MYSQL_HOST", "127.0.0.1")
+MYSQL_PORT = int(os.getenv("MYSQL_PORT", "10016"))
+MYSQL_USER = os.getenv("MYSQL_USER", "root")
+MYSQL_PASSWORD = os.getenv("MYSQL_PASSWORD", "root")
+MYSQL_DATABASE = os.getenv("MYSQL_DATABASE", "local")
+
 # Costanti di dominio allineate a plugin/ladi-core (schema v1.4)
 SEASON_YEAR = 2026
 FANTASY_BUDGET = 100.0
